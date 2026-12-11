@@ -12,6 +12,6 @@
   "license": "ISC",
   "dependencies": {
     "async": "3.2.2",
-    "mongodb": "3.7.4"
+    "mongodb": "7.9.0"
   }
 }
